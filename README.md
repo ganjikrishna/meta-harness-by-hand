@@ -9,25 +9,9 @@ I have been running that layer by hand across Claude, Codex, and Pi, with a mana
 
 ## How it flows
 
-```mermaid
-flowchart TD
-    H["Human asks and approves"] --> M["Manager seat"]
-    M --> F["Fleet named roles"]
-    F --> G{"Gate tested and matches ask"}
-    G -- No --> F
-    G -- Yes --> R["Report tested line first"]
-    R --> H
-```
+![Manager flow](flow.svg)
 
-```mermaid
-flowchart LR
-    A[Ask in human words] --> B[Cheapest verifiable seat]
-    B --> C[Build]
-    C --> D[Cold test, ordinary work]
-    D --> E{Pass?}
-    E -- No --> C
-    E -- Yes --> F[Human sees it]
-```
+![Gate flow](gate.svg)
 
 ## The system
 
