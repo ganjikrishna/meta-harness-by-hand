@@ -11,11 +11,11 @@ I have been running that layer by hand across Claude, Codex, and Pi, with a mana
 
 ```mermaid
 flowchart TD
-    H[Human: asks, decides, approves] --> M[Manager seat: judgment and dispatch]
-    M --> F[Fleet: named roles, scoped work]
-    F --> G{Gate: tested, checked, matches the ask?}
+    H["Human asks and approves"] --> M["Manager seat"]
+    M --> F["Fleet named roles"]
+    F --> G{"Gate tested and matches ask"}
     G -- No --> F
-    G -- Yes --> R[Report: tested line first, NOT VERIFIED line]
+    G -- Yes --> R["Report tested line first"]
     R --> H
 ```
 
